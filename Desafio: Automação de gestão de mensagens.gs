@@ -10,9 +10,7 @@ function processarEmailsSetor() {
     'Informamos que a solicitação foi recebida e está sendo tratada internamente. Assim que houver um posicionamento, retornaremos com a devida resposta.\n\n' +
     'Atenciosamente.';
 
-  const conversas = GmailApp.search(
-    `from:${remetente} is:unread in:inbox`
-  );
+  const conversas = GmailApp.search(`from:${remetente} is:unread in:inbox`);
 
   for (const conversa of conversas) {
     const mensagens = conversa.getMessages();
